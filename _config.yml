@@ -1,0 +1,19 @@
+theme: jekyll-theme-cayman
+title: Horizon Daily
+description: Denný AI prehľad technologických správ (Horizon na Synology NAS)
+baseurl: "/horizon-daily"
+url: "https://mikulakj.github.io"
+markdown: kramdown
+future: true
+plugins:
+  - jekyll-feed
+feed:
+  path: feed.xml
+exclude:
+  - "README.md"
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "default"

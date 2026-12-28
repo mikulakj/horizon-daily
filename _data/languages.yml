@@ -1,0 +1,31 @@
+# Jazyky stránky v poradí prepínača (pôvodná šablóna: github.com/Thysrael/Horizon docs/_data/languages.yml)
+- code: sk
+  name: Slovenčina
+  dir: ltr
+  switcher: Jazyk
+  feed: feed-sk.xml
+  home:
+    intro: "Denný prehľad technologických správ vybraných a zhrnutých AI pomocou [Horizon](https://github.com/Thysrael/Horizon). Generuje sa automaticky každé ráno."
+    docs: O projekte
+    digest: Denný prehľad
+    subscribe: Odoberať po slovensky
+    empty: Zatiaľ žiadne prehľady
+    links:
+      - title: Horizon na GitHube
+        url: https://github.com/Thysrael/Horizon
+        note: "open-source nástroj, ktorý prehľad vytvára"
+- code: en
+  name: English
+  dir: ltr
+  switcher: Language
+  feed: feed-en.xml
+  home:
+    intro: "Daily tech news digest curated and summarized by AI with [Horizon](https://github.com/Thysrael/Horizon). Generated automatically every morning."
+    docs: About
+    digest: Daily Digest
+    subscribe: Subscribe English
+    empty: No posts yet
+    links:
+      - title: Horizon on GitHub
+        url: https://github.com/Thysrael/Horizon
+        note: "the open-source tool that builds this digest"
